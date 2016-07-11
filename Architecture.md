@@ -7,7 +7,7 @@ Clappr main classes:
 
 [[/main_classes.png]]
 
-* ** Player ** : Main external interface.
-* ** Core ** : Keep the global state and the main display area.
-* ** Container ** : Handle a display area where a media can be played.
-* ** Playback ** : The actual media playback (HLS, DASH, ...)
+* __Player__ : Main external interface.
+* __Core__ : Keep the global state and the main display area.
+* __Container__ : Handle a display area where a media can be played.
+* __Playback__ : The actual media playback (HLS, DASH, ...)
