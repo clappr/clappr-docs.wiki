@@ -48,6 +48,7 @@ A plugin is only valid with an associated scope (e.g.: Core or Container).
 A plugin name must be unique in its scope.
 
 Plugin lifecycle (managed by its scope):
+
 1. Create (associate scope)
 2. Bind events
 3. Render
