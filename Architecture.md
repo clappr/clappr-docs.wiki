@@ -25,3 +25,42 @@ Clappr is plugin oriented:
 Follows the main components relation with base classes:
 
 [[/classes_full.png]]
+
+## Main components
+### Core
+Basic interface:
+* State [`idle`, `ready`]
+* Plugins [`add`/`remove`]
+* Load (`source`)
+
+### Container
+Basic interface:
+* State [`idle`, `ready`]
+* Interaction events
+* Plugins [`add`/`remove`]
+* Load (`source`)
+
+### Playback
+
+### Plugin
+A plugin is only valid with an associated scope (e.g.: Core or Container).
+
+A plugin name must be unique in its scope.
+
+Plugin lifecycle (managed by its scope):
+1. Create (associate scope)
+2. Bind events
+3. Render
+4. ...
+5. Destroy (scope destroyed or plugin removed from scope)
+6. Unbind events
+
+### Media Control
+Clappr media controls are a Core Plugin.
+* Name: `MEDIA_CONTROL`
+* Render
+ * Layers / Panels
+ * Add controls (Core plugins)
+ * Layout controls
+
+### Loader
