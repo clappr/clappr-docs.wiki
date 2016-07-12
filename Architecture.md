@@ -52,7 +52,7 @@ Plugin lifecycle (managed by its scope):
 1. Create (associate scope)
 2. Bind events
 3. Render
-4. 
+4. ...
 5. Destroy (scope destroyed or plugin removed from scope)
 6. Unbind events
 
