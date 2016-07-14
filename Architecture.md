@@ -65,3 +65,6 @@ Clappr media controls are a Core Plugin.
  * Layout controls
 
 ### Loader
+Loader is responsible to manage the start and configuration of all components.
+
+[[/loader_sequence.png]]
