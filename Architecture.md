@@ -27,6 +27,11 @@ Follows the main components relation with base classes:
 [[/classes_full.png]]
 
 ## Main components
+### Player
+Player states:
+
+[[/player_states.png]]
+
 ### Core
 Basic interface:
 * State [`idle`, `ready`]
