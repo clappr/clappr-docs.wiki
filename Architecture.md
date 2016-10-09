@@ -26,6 +26,11 @@ Follows the main components relation with base classes:
 
 [[/classes_full.png]]
 
+## Kotlin Specific
+As Kotlin does not support multiple inheritance, UIPlugin uses delegation:
+
+[[/kotlin_plugin_classes.png]]
+
 ## Main components
 ### Player
 Player states:
