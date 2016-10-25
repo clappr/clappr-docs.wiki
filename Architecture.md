@@ -51,6 +51,13 @@ Basic interface:
 * Load (`source`)
 
 ### Playback
+Playback must provide support querying based on media source and mime type.
+
+[[/playback_class.png]]
+
+Playback states:
+
+[[/playback_states.png]]
 
 ### Plugin
 A plugin is only valid with an associated scope (e.g.: Core or Container).
@@ -75,6 +82,6 @@ Clappr media controls are a Core Plugin.
  * Layout controls
 
 ### Loader
-Loader is responsible to manage the start and configuration of all components.
+Loader is responsible to manage the start and configuration of all components, including playback selection.
 
 [[/loader_sequence.png]]
