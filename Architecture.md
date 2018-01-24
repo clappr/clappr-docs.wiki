@@ -61,7 +61,7 @@ Playback states:
 
 The Player has yet some events that don't change its state:
 1. `requestFullscreen` and `exitFullscreen` that can be called in any player state.
-2. `requestPosterUpdate`, `willUpdatePoster` and `didUpdatePoster that can be called in `Stalled` player state.
+2. `requestPosterUpdate`, `willUpdatePoster` and `didUpdatePoster` that can be called in `Stalled` player state.
 3. `mediaOptionsSelected` that can be called in the states `Idle`, `Playing` or `Pause`.
 
 ### Plugin
