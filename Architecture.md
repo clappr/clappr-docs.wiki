@@ -57,7 +57,7 @@ Playback must provide support querying based on media source and mime type.
 
 Playback states:
 
-[[/playback_states.png]]
+[[/clappr_playback_states.png]]
 
 The Player has yet some events that don't change its state:
 1. `requestFullscreen` and `exitFullscreen` that can be called in any player state.
