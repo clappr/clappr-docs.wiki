@@ -57,7 +57,7 @@ Playback must provide support querying based on media source and mime type.
 
 Playback states:
 
-[[/playback_states.png]]
+![Clappr - Playback State](https://drive.google.com/open?id=1OEJ-vwFtiUehAPi-Nnr_7N58ZQeSS67w)
 
 The Player has yet some events that don't change its state:
 1. `requestFullscreen` and `exitFullscreen` that can be called in any player state.
