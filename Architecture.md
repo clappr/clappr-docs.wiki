@@ -59,6 +59,11 @@ Playback states:
 
 [[/playback_states.png]]
 
+The Player has yet some events that don't change its state:
+`requestFullscreen`and `exitFullscreen` that can be called in any player state.
+`requestPosterUpdate`, `willUpdatePoster` and `didUpdatePoster that can be called in `Stalled` player state.
+`mediaOptionsSelected` that can be called in the states `Idle`, `Playing` or `Pause`.
+
 ### Plugin
 A plugin is only valid with an associated scope (e.g.: Core or Container).
 
