@@ -31,6 +31,11 @@ As Kotlin does not support multiple inheritance, UIPlugin uses delegation:
 
 [[/kotlin_plugin_classes.png]]
 
+## Swift Specific
+As Swift does not support multiple inheritance, UIPlugin uses delegation:
+
+[[/ios/ios-architecture.png]]
+
 ## Main components
 ### Player
 Player states:
