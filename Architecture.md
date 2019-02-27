@@ -34,7 +34,7 @@ As Kotlin does not support multiple inheritance, UIPlugin uses delegation:
 ## Swift Specific
 As Swift does not support multiple inheritance, UIPlugin uses delegation:
 
-[[/ios/ios-architecture.png]]
+[[/ios/architecture-ios.png]]
 
 ## Main components
 ### Player
